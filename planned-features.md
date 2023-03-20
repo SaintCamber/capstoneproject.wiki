@@ -1,3 +1,12 @@
+# planned features 
+1 CRUD songs 
+2 CRUD playlists
+3 R Search
+4 crd likes 
+5 store songs to be played in the cloud 
+6 following users and listen to their playlists
+
+
 # User Stories
 
 ## Users
