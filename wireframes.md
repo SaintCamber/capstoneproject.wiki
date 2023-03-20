@@ -8,5 +8,5 @@
 <img width="960" alt="search" src="https://user-images.githubusercontent.com/105817556/226456307-f84f5b6c-bd09-4022-9879-2eb081cb514a.png">
 
 
-#playlist page
+# playlist page
 <img width="781" alt="playlist page" src="https://user-images.githubusercontent.com/105817556/226456805-8a91cd1c-14d9-464a-9726-35e4bfa78156.png">
