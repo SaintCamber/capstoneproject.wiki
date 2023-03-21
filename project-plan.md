@@ -1,7 +1,7 @@
 
 # User Stories
 ## ADMIN User Stories
-### Songs
+## Songs
     * Create
       * As an admin user, I want to be able to add a new song to the database via a form.
       * When I'm on the /new-song page:
@@ -22,7 +22,7 @@
         * When I'm on the /delete-song/:id page for a specific song:
         * I can click a "Delete" button to permanently remove the song from the database.
         * So that I can remove songs that are no longer needed or that have incorrect information.
-### Albums
+## Albums
     * Create
         * As an admin user, I want to be able to add a new album to the database via a form.
         * When I'm on the /new-album page:
@@ -39,16 +39,32 @@
        * I can modify the album's title, artist, genre, release year, and album art image URL.
        * So that I can update the album's information if it is incorrect or outdated.
     * Delete
-As an admin user, I want to be able to delete an existing album from the database.
-When I'm on the /delete-album/:id page for a specific album:
-I can click a "Delete" button to permanently remove the album from the database.
-So that I can remove albums that are no longer needed or that have incorrect information.
-Artists
-Create
-As an admin user, I want to be able to add a new artist to the database via a form.
-When I'm on the /new-artist page:
-I can enter the artist's name, genre, and artist image URL.
-So that th
+       * As an admin user, I want to be able to delete an existing album from the database.
+       * When I'm on the /delete-album/:id page for a specific album:
+       * I can click a "Delete" button to permanently remove the album from the database.
+       * So that I can remove albums that are no longer needed or that have incorrect information.
+## Artists
+    * Create
+       * As an admin user, I want to be able to add a new artist to the database via a form.
+       * When I'm on the /new-artist page:
+       * I can enter the artist's name, genre, and artist image URL.
+       * So that artists can be added to the database and made available for users to discover
+    * Read
+        * As an admin user, I want to be able to view all artists in the database on an /artists page.
+        * When I'm on the /artists page:
+        * I can see a list of all artists in the database, including their bio and available discography.
+        * So that I can review the existing artists in the database.
+    * Update
+       * As an admin user, I want to be able to edit an existing artist in the database.
+       * When I'm on the /edit-artist/:id page for a specific artist:
+       * I can modify the artists bio info
+       * So that I can update the artists information if it is incorrect or outdated.
+    * Delete
+       * As an admin user, I want to be able to delete an existing artist from the database.
+       * When I'm on the /delete-artist/:id page for a specific artist:
+       * I can click a "Delete" button to permanently remove the artist from the database.
+       * So that I can remove artist that are no longer needed or that have incorrect information.
+
 ## Standard Users
 
 ### Sign Up
