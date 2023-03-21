@@ -123,5 +123,22 @@
 * I can select one or more options and share the song or playlist with my friends.
 * So that I can share my favorite music with others and discover new music from my friends.
 
-
+# Following
+## Follow Other Users
+  * As a logged in user, I want to be able to follow other users on the site.
+  * When I'm on the /users page:
+  * I can search for other users by username and see a list of users matching my search criteria.
+  * When I'm on a user's profile page:
+  * I can click a Follow button to start following that user.
+  * So that I can keep up to date with the music preferences of users whose taste I appreciate.
+## Unfollow Other Users
+  * As a logged in user, I want to be able to unfollow other users on the site.
+  * When I'm on a user's profile page that I am following:
+  * I can click an Unfollow button to stop following that user.
+  * So that I can control the users whose music preferences I am keeping track of.
+## View Followed Users' Playlists
+* As a logged in user, I want to be able to view playlists created by users that I am following.
+  * When I'm on the /playlists page:
+    * I can click a Followed Users' Playlists button to view a list of all the playlists created by users I am following.
+    * So that I can easily access the playlists of users whose music preferences I am interested in.
 
