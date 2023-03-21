@@ -91,7 +91,7 @@
 # Searching
 * Search for songs or artists
   *As a user, I want to be able to search for songs or artists by typing keywords into a search bar.
-   *When I'm on the /search page:
+  *When I'm on the /search page:
     * I can type in a keyword or phrase that matches the song or artist I'm looking for.
     * I can see a list of search results that match my query, with relevant information such as song title, artist, album, and length.
     * I can click on a result to be taken to a page with more information about the song or artist.
@@ -111,7 +111,7 @@
 * I can click a button to create a new playlist.
 * I can give the playlist a name and add songs to it.
 * I can see a list of all my playlists, with the ability to play them in order.
- *So that I can listen to my favorite songs in a specific order without needing to manually select each one.
+* So that I can listen to my favorite songs in a specific order without needing to manually select each one.
 
 # prospective feature stories for later refactoring and polishing
 ## Sharing
