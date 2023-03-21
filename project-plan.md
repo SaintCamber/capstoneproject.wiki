@@ -1,7 +1,55 @@
 
 # User Stories
-
-## Users
+## ADMIN User Stories
+### Songs
+    * Create
+      * As an admin user, I want to be able to add a new song to the database via a form.
+      * When I'm on the /new-song page:
+      * I can enter the song's title, artist, album, genre, and release year.
+      * So that the song can be added to the database and made available for users to listen to.
+    * Read
+      * As an admin user, I want to be able to view all songs in the database on a /songs page.
+      * When I'm on the /songs page:
+      * I can see a list of all songs in the database, including their title, artist, album, genre, and release year.
+      * So that I can review the existing songs in the database.
+    * Update
+        * As an admin user, I want to be able to edit an existing song in the database.
+        * When I'm on the /edit-song/:id page for a specific song:
+        * I can modify the song's title, artist, album, genre, and release year.
+        * So that I can update the song's information if it is incorrect or outdated.
+    * Delete
+        * As an admin user, I want to be able to delete an existing song from the database.
+        * When I'm on the /delete-song/:id page for a specific song:
+        * I can click a "Delete" button to permanently remove the song from the database.
+        * So that I can remove songs that are no longer needed or that have incorrect information.
+### Albums
+    * Create
+        * As an admin user, I want to be able to add a new album to the database via a form.
+        * When I'm on the /new-album page:
+        * I can enter the album's title, artist, genre, release year, and album art image URL.
+        * So that the album can be added to the database and made available for users to listen to.
+    * Read
+        * As an admin user, I want to be able to view all albums in the database on an /albums page.
+        * When I'm on the /albums page:
+        * I can see a list of all albums in the database, including their title, artist, genre, release year, and album art image.
+        * So that I can review the existing albums in the database.
+    * Update
+       * As an admin user, I want to be able to edit an existing album in the database.
+       * When I'm on the /edit-album/:id page for a specific album:
+       * I can modify the album's title, artist, genre, release year, and album art image URL.
+       * So that I can update the album's information if it is incorrect or outdated.
+    * Delete
+As an admin user, I want to be able to delete an existing album from the database.
+When I'm on the /delete-album/:id page for a specific album:
+I can click a "Delete" button to permanently remove the album from the database.
+So that I can remove albums that are no longer needed or that have incorrect information.
+Artists
+Create
+As an admin user, I want to be able to add a new artist to the database via a form.
+When I'm on the /new-artist page:
+I can enter the artist's name, genre, and artist image URL.
+So that th
+## Standard Users
 
 ### Sign Up
 
