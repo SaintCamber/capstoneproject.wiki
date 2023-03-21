@@ -88,3 +88,40 @@
 
 
 
+# Searching
+* Search for songs or artists
+  *As a user, I want to be able to search for songs or artists by typing keywords into a search bar.
+   *When I'm on the /search page:
+    * I can type in a keyword or phrase that matches the song or artist I'm looking for.
+    * I can see a list of search results that match my query, with relevant information such as song title, artist, album, and length.
+    * I can click on a result to be taken to a page with more information about the song or artist.
+      *So that I can find the music I want to listen to quickly and easily.
+# Playing Music
+### Playing songs
+* As a user, I want to be able to play songs directly from the website.
+* When I'm on the /play page:
+* I can see a visual representation of the song's waveform.
+* I can click a Play button to start playing the song.
+* I can click a Pause button to pause the song.
+* I can drag a progress bar to skip to a specific part of the song.
+* So that I can enjoy my favorite music without needing to use another app or program.
+### Creating and playing playlists
+* As a user, I want to be able to create playlists of songs and play them in order.
+* When I'm on the /playlists page:
+* I can click a button to create a new playlist.
+* I can give the playlist a name and add songs to it.
+* I can see a list of all my playlists, with the ability to play them in order.
+ *So that I can listen to my favorite songs in a specific order without needing to manually select each one.
+
+# prospective feature stories for later refactoring and polishing
+## Sharing
+* Sharing songs or playlists
+* As a user, I want to be able to share songs or playlists with my friends.
+* When I'm on the /share page:
+* I can click a button to share a song or playlist on social media or via email.
+* I can see a list of sharing options, such as Facebook, Twitter, or email.
+* I can select one or more options and share the song or playlist with my friends.
+* So that I can share my favorite music with others and discover new music from my friends.
+
+
+
