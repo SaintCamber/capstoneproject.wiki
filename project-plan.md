@@ -72,6 +72,32 @@
     * I can click "Delete" to permanently delete a playlist I have created.
       * So that when I realize I no longer like the collection I can delete it
 
+# Commenting on Playlists
+## Add a Comment
+  * As a logged in user, I want to be able to add comments to other users' playlists.
+  * When I'm viewing another user's playlist:
+  * I can click on a "Add Comment" button to open a form to submit a comment.
+  * I can write my comment in the form and submit it.
+  * So that I can share my thoughts and feedback on other users' playlists.
+##View Comments
+  * As a logged in or logged out user, I want to be able to view comments on other users' playlists.
+  * When I'm viewing another user's playlist:
+  * I can see a list of comments that other users have added to the playlist.
+  * So that I can read what other users think about the playlist and discover new music.
+
+## Updating comments
+  * As a logged in user, I want to be able to edit my comments on playlists by clicking an Edit button associated with the comment.
+  * When I'm on a playlist page and I have previously commented on the playlist:
+  * I can click the "Edit" button associated with my comment to modify it.
+  * So that I can correct any errors or update my thoughts on the playlist.
+
+## Delete a Comment
+  * As a logged in user, I want to be able to delete my own comments on other users' playlists.
+  * When I'm viewing a comment that I've added to another user's playlist:
+  * I can click on a "Delete" button to remove my comment from the playlist.
+  * So that I can delete any comments that I no longer want to be associated with the playlist.
+
+
 
 #Likes
 
