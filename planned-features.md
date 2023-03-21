@@ -4,7 +4,6 @@
 * CRUD comments from users 
 * CRD likes 
 * store songs to be played in the cloud 
-* following users and listening to their playlists
 * R Search- bonus
 
 # assuming the above are all finished
